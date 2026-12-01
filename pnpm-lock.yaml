@@ -146,8 +146,8 @@ importers:
         specifier: ^30.1.2
         version: 30.1.2
       leaflet:
-        specifier: 2.0.0-beta.1
-        version: 2.0.0-beta.1
+        specifier: 2.0.0-beta.5
+        version: 2.0.0-beta.5
       mode-watcher:
         specifier: ^1.1.0
         version: 1.1.0(svelte@5.57.2(@typescript-eslint/types@8.69.0))
@@ -2603,8 +2603,8 @@ packages:
     resolution: {integrity: sha512-nbD8lB9EB3wNdMhOCdx5Li8DxnLbvKByylRLcJ1h+4SkrowVeECAyZlyiKMThF7xFdRz0jSQ2MoJr+wXux2y0Q==}
     engines: {node: '>=20.0.0'}
 
-  leaflet@2.0.0-beta.1:
-    resolution: {integrity: sha512-CfEZEKWiksxVmTMn30OQZVfn2inJruglgRajUGP3euWtxYrrSUxMh0Q3i50DVUQ30JeToybdaItgbwSa1D57CQ==}
+  leaflet@2.0.0-beta.5:
+    resolution: {integrity: sha512-Uss7RkASrrilTfQcWjej4MaqnoyAZgAk4rT2+gihKjAlqi/axhgdhoRNR99ROMM6ZMZ4WZyvtAuIwQ0VElgu/Q==}
 
   levn@0.4.1:
     resolution: {integrity: sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ==}
@@ -6139,7 +6139,7 @@ snapshots:
 
   kysely@0.28.17: {}
 
-  leaflet@2.0.0-beta.1:
+  leaflet@2.0.0-beta.5:
     dependencies:
       '@types/geojson': 7946.0.16
 
