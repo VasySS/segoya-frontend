@@ -57,7 +57,7 @@
 		"@vitest/coverage-v8": "^5.1.0",
 		"@vitest/eslint-plugin": "^1.6.27",
 		"@vitest/ui": "^5.1.0",
-		"bits-ui": "^2.20.1",
+		"bits-ui": "^2.22.0",
 		"bowser": "2.15.1",
 		"cap-widget": "0.1.64",
 		"clsx": "^2.1.1",
